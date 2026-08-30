@@ -1,0 +1,27 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+infraestructura_iud_ea1.egg-info/
+
+# IDE / sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# No ignorar evidencia de entrega:
+# src/xlsx/
+# src/static/auditoria/
+# src/db/

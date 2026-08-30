@@ -1,0 +1,36 @@
+============================================================
+AUDITORÍA DE INGESTA - EA1
+Proyecto: Infraestructura y arquitectura para Big Data
+Estudiante: Jhon Jairo Fuentes Turizo
+Fuente: Open Brewery DB (https://api.openbrewerydb.org/v1/breweries)
+Motor de almacenamiento: MySQL (sustitución documentada de SQLite)
+============================================================
+Marca de tiempo: 2026-08-30 01:41:19 UTC
+
+1. CONTEOS
+   Registros extraídos de la API : 11848
+   Registros almacenados en MySQL: 11848
+   ¿Coinciden los conteos?       : SÍ
+
+2. INTEGRIDAD DE CAMPOS CLAVE
+   Campos comparados: name, brewery_type, city, country, state
+   Registros comunes : 11848
+   Discrepancias     : 0
+   ¿Campos coinciden?: SÍ
+   Sin discrepancias en campos clave.
+
+3. IDENTIFICADORES FALTANTES / EXTRA
+   IDs en API ausentes en MySQL: 0
+   Ninguno.
+   IDs en MySQL no presentes en API: 0
+   Ninguno.
+
+4. CONFIRMACIÓN DE INTEGRIDAD
+   Resultado: INTEGRIDAD CONFIRMADA
+   Criterio: mismos IDs entre API y MySQL + igualdad en campos clave.
+
+5. NOTAS
+   - Motor usado: MySQL 8 (XAMPP en PC del estudiante / servicio en CI).
+   - Justificación: el estudiante requiere MySQL/XAMPP en lugar de SQLite.
+   - Operación de carga: INSERT ... ON DUPLICATE KEY UPDATE (idempotente).
+============================================================
