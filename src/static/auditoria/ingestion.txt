@@ -5,7 +5,7 @@ Estudiante: Jhon Jairo Fuentes Turizo
 Fuente: Open Brewery DB (https://api.openbrewerydb.org/v1/breweries)
 Motor de almacenamiento: MySQL (sustitución documentada de SQLite)
 ============================================================
-Marca de tiempo: 2026-08-30 01:41:19 UTC
+Marca de tiempo: 2026-08-30 11:19:28 UTC
 
 1. CONTEOS
    Registros extraídos de la API : 11848
